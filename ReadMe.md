@@ -1,0 +1,119 @@
+# Nike Competitive-Running Inventory Allocation Optimization
+
+## Project Overview
+
+This project develops a multi-objective optimization decision model for allocating a limited supply of premium competitive-running shoes across Nike Direct, Nike retail stores, and wholesale running retailers.
+
+The model evaluates two competing business objectives:
+
+1. Maximize expected contribution profit.
+2. Maximize customer service quality, measured by the percentage of forecast demand fulfilled.
+
+The purpose is to identify efficient inventory allocation strategies and demonstrate the tradeoffs between profitability and customer fulfillment.
+
+## Business Problem
+
+Nike must decide how to distribute limited inventory across different sales channels and shoe sizes.
+
+Allocating more inventory to higher-margin channels can improve profitability, but it may reduce product availability in other channels. Allocating additional inventory to improve availability can also create leftover inventory and markdown costs.
+
+The optimization model evaluates these competing priorities to help identify effective allocation strategies.
+
+## Objectives
+
+- **Objective 1:** Maximize contribution profit.
+- **Objective 2:** Maximize customer fulfillment rate.
+
+## Dataset
+
+The project uses a synthetic dataset containing 100 inventory allocation scenarios.
+
+The dataset includes:
+
+- Six competitive-running shoe sizes.
+- Three distribution channels.
+- A fixed inventory supply of 1,200 shoes.
+- Forecast demand by shoe size and sales channel.
+- Channel contribution margins.
+- Handling costs.
+- Leftover inventory markdown penalties.
+
+The dataset is illustrative and does not represent confidential Nike business information.
+
+Dataset location: `data/nike_inventory_data.csv`
+
+## Methodology
+
+The project follows these steps:
+
+1. Generate synthetic inventory allocation scenarios.
+2. Validate and explore the dataset.
+3. Calculate contribution profit and customer fulfillment.
+4. Identify Pareto-optimal and dominated solutions.
+5. Analyze dominated solutions.
+6. Identify five strategic solutions.
+7. Visualize the tradeoffs between business objectives.
+8. Interpret the results from a business perspective.
+
+## Strategic Solutions
+
+The model evaluates five approaches:
+
+- Balanced Strategy
+- Equity Strategy
+- Profit Priority Strategy
+- Customer Service Priority Strategy
+- Custom Weighted Strategy (70% profit / 30% fulfillment)
+
+These strategies demonstrate how different business priorities can influence inventory allocation decisions.
+
+## Visualizations
+
+The project includes a three-panel visualization showing:
+
+1. Inventory allocation decisions.
+2. The Pareto frontier and objective tradeoffs.
+3. The relationship between Nike Direct allocation, profit, and fulfillment.
+
+Visualization location: `images/nike_optimization_visualizations.png`
+
+## Repository Structure
+
+```text
+final_project_applied_ai/
+│
+├── data/
+│   └── nike_inventory_data.csv
+│
+├── images/
+│   └── nike_optimization_visualizations.png
+│
+├── optimization_engine.ipynb
+│
+└── README.md
+```
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+- GitHub
+
+## How to Run
+
+1. Clone this repository.
+2. Open the project in Visual Studio Code.
+3. Install the required Python libraries.
+4. Open `optimization_engine.ipynb`.
+5. Run the notebook cells from beginning to end.
+
+## Limitations
+
+The project uses synthetic data and evaluates 100 generated allocation scenarios. The results are intended to demonstrate multi-objective optimization concepts and should not be interpreted as actual Nike business results.
+
+## Conclusion
+
+This project demonstrates how multi-objective optimization can help businesses evaluate competing goals, understand tradeoffs, and make more informed inventory allocation decisions.
