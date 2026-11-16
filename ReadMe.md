@@ -22,7 +22,7 @@ The optimization model evaluates these competing priorities to help identify eff
 ## Objectives
 
 - **Objective 1:** Maximize contribution profit.
-- **Objective 2:** Maximize customer fulfillment rate.
+- **Objective 2:** Maximize customer service quality, measured as the average fulfillment rate across Nike Direct, Nike retail, and wholesale channels. Each channel's fulfillment rate is calculated using fulfilled demand divided by forecast demand for that channel.
 
 ## Dataset
 
@@ -113,6 +113,41 @@ final_project_applied_ai/
 ## Limitations
 
 The project uses synthetic data and evaluates 100 generated allocation scenarios. The results are intended to demonstrate multi-objective optimization concepts and should not be interpreted as actual Nike business results.
+
+## Results and Findings
+
+The final model evaluated 100 inventory allocation scenarios and identified two Pareto-optimal solutions.
+
+### Pareto-Optimal Results
+
+| Scenario | Contribution Profit | Fulfillment Rate |
+| -------- | ------------------: | ---------------: |
+| 2        |          $52,916.00 |           66.36% |
+| 79       |          $45,941.00 |           66.74% |
+
+Scenario 2 provides the highest contribution profit, while Scenario 79 achieves the highest customer fulfillment rate.
+
+Scenario 79 improves fulfillment by approximately 0.38 percentage points compared with Scenario 2, while Scenario 2 generates $6,975 more contribution profit.
+
+### Strategic Allocation Comparison
+
+| Strategy                  | Scenario | Nike Direct | Nike Retail | Wholesale |
+| ------------------------- | -------: | ----------: | ----------: | --------: |
+| Balanced                  |        2 |         606 |         260 |       334 |
+| Equity                    |        2 |         606 |         260 |       334 |
+| Profit Priority           |        2 |         606 |         260 |       334 |
+| Customer Service Priority |       79 |         293 |         410 |       497 |
+| Custom Weighted (70/30)   |        2 |         606 |         260 |       334 |
+
+Each strategy allocates the full inventory supply of 1,200 shoes.
+
+### Business Interpretation
+
+The results demonstrate that inventory allocation involves competing business priorities.
+
+Scenario 2 is the strongest choice when profitability is the primary concern. Scenario 79 provides a slightly higher fulfillment rate and distributes more inventory through retail and wholesale channels.
+
+The model demonstrates how multi-objective optimization can help decision-makers compare alternative allocation strategies rather than relying on a single performance measure.
 
 ## Conclusion
 
