@@ -1,6 +1,6 @@
-
-pandas
 numpy
+pandas
 matplotlib
+seaborn
 jupyter
-ipykernel
+notebook
