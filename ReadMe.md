@@ -214,10 +214,10 @@ images/scenario_recommendations.png
 | What-If Condition | Recommended Solution |
 | ----------------- | -------------------: |
 | Higher Service Priority | 79 |
-| Higher Profit Priority | 2 |
-| Reduced Budget | 2 |
+| Higher Profit Priority | 79 |
+| Reduced Budget | 79 |
 
-The results demonstrate that Scenario 79 is preferred when customer service receives greater weight, while Scenario 2 is preferred when profitability receives greater weight.
+The executed what-if analysis returns Scenario 79 in all three cases. This occurs because the what-if cases inherit the normal-operations minimum fulfillment requirement of 66.5%, which eliminates Scenario 2 before strategic weights are applied. The budget-cut business scenario is different: it explicitly lowers the service threshold to 63%, allowing Scenario 2 to become feasible and profit-focused.
 
 ### Final Recommendation
 
@@ -277,6 +277,21 @@ The architecture diagram is saved at:
 ```text
 images/phase2_agent_architecture.png
 ```
+
+### Research Basis for Numerical Thresholds
+
+The numerical thresholds are transparent modeling assumptions calibrated to the 1,200-unit synthetic launch scenario. They are not claims about Nike's confidential operating data.
+
+| Threshold | Model Value | Rationale |
+| --------- | ----------: | --------- |
+| Total inventory | 1,200 units | Fixed by the synthetic production-run design. |
+| Nike Direct capacity | 650 units | Limits channel concentration and represents a modeled direct-channel capacity. |
+| Nike Retail capacity | 450 units | Represents a modeled store-channel capacity during the planning period. |
+| Wholesale capacity | 500 units | Represents modeled partner capacity and preserves wholesale coverage. |
+| Baseline distribution budget | $5,500 | Conservative planning cap above the modeled handling-cost range; stress-tested at $4,500 and $4,700. |
+| Minimum fulfillment | 66.5% | Set between the two Phase 1 frontier outcomes, 66.36% and 66.74%, so the filter demonstrates a meaningful service tradeoff. |
+
+The public sources establish the business context for these assumptions. Nike's 2025 Form 10-K documents Nike Direct and wholesale channels and warns that excess inventory can lead to write-downs and discounted sales. The Nike Alphafly product page supports treating size-level availability as a relevant service concern. World Athletics competition rules support treating product compliance as a hard gate. The sources do not publish the synthetic thresholds used in this educational model.
 
 ## Visualizations
 

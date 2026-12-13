@@ -48,7 +48,7 @@ recommendation represents the best compromise for the current scenario.
 
 Alternatives Considered
 -----------------------
-Other high-ranking feasible scenario IDs: 
+No other feasible Pareto solution remained under this scenario. Scenario 2 was considered but failed the 66.5% service threshold.
 
 Risks and Limitations
 ---------------------
